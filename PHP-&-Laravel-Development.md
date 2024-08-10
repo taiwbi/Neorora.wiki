@@ -12,7 +12,7 @@ To install them, use Composer with the following commands:
 
 ```sh
 composer require --dev "larastan/larastan:^2.0"
-composer require tomasvotruba/bladestan --dev
+composer require --dev "tomasvotruba/bladestan"
 ```
 
 ### Step 2: Configure PHPStan
